@@ -1,0 +1,20 @@
+{
+  "name": "rohit-osint-api",
+  "version": "1.0.0",
+  "description": "Number OSINT API",
+  "private": true{
+  "version": 2,
+  "builds": [
+    {
+      "src": "osintrt.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "osintrt.js"
+    }
+  ]
+}
+}
